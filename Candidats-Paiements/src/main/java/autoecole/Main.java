@@ -1,6 +1,7 @@
 package autoecole;
 
 import autoecole.dao.Database;
+import autoecole.planning.ui.PanneauPlanning;
 import autoecole.ui.PanneauCandidats;
 import autoecole.ui.PanneauExamens;
 import autoecole.ui.PanneauPaiements;
@@ -10,8 +11,7 @@ import javax.swing.JOptionPane;
 import javax.swing.JTabbedPane;
 
 /**
- * Point de départ du programme.
- * Fenêtre provisoire : le Membre C la remplacera par la fenêtre principale du groupe.
+ * Point de départ du programme et navigation entre les modules de l'auto-école.
  */
 public class Main {
 
@@ -24,11 +24,12 @@ public class Main {
             return;
         }
 
-        // 2) Créer la fenêtre avec 3 onglets
+        // 2) Créer la fenêtre avec les onglets des deux modules
         JTabbedPane onglets = new JTabbedPane();
         onglets.addTab("Candidats", new PanneauCandidats());
         onglets.addTab("Paiements", new PanneauPaiements());
         onglets.addTab("Examens", new PanneauExamens());
+        onglets.addTab("Planning", new PanneauPlanning());
 
         JFrame fenetre = new JFrame("Auto-école");
         fenetre.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);

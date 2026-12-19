@@ -2,15 +2,9 @@
 
 Le module `autoecole.planning` ajoute la gestion des moniteurs, du parc automobile, des entretiens et des séances de code ou de conduite. Il utilise les classes candidat et la base SQLite déjà présentes dans le projet. Ses classes métier, services, accès aux données et écrans Swing restent dans un package séparé.
 
-## Intégration à la fenêtre principale
+## Accès depuis la fenêtre principale
 
-Le module fournit `autoecole.planning.ui.PanneauPlanning`. Pour l'afficher dans la fenêtre existante, ajoutez l'import suivant dans `Main.java` puis un onglet après les onglets actuels :
-
-```java
-import autoecole.planning.ui.PanneauPlanning;
-
-onglets.addTab("Planning", new PanneauPlanning());
-```
+L'onglet « Planning » est maintenant ajouté dans `Main.java` à côté de Candidats, Paiements et Examens.
 
 `PanneauPlanning` prépare ses tables au premier lancement. Les tables du module ont le préfixe `planning_` et sont créées dans le même fichier `autoecole.db`.
 
